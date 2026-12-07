@@ -1,0 +1,29 @@
+# Rider
+.idea/
+
+# Visual Studio
+.vs/
+
+# Build output
+bin/
+obj/
+
+# Test results
+TestResults/
+
+# Logs
+logs/
+*.log
+
+# Backups
+*.fbk
+*.fbk.json
+
+# Local configuration
+settings.json
+credentials.dat
+
+# User files
+*.user
+*.suo
+*.DotSettings.user
