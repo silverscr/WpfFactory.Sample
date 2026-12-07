@@ -1,0 +1,89 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "WpfFactory.Sample.Wpf/1.0.0": {
+        "dependencies": {
+          "WpfFactory.Sample.Application": "1.0.0",
+          "WpfFactory.Sample.Infrastructure": "1.0.0"
+        },
+        "runtime": {
+          "WpfFactory.Sample.Wpf.dll": {}
+        }
+      },
+      "FirebirdSql.Data.FirebirdClient/10.3.4": {
+        "runtime": {
+          "lib/net8.0/FirebirdSql.Data.FirebirdClient.dll": {
+            "assemblyVersion": "10.3.4.0",
+            "fileVersion": "10.3.4.0"
+          }
+        }
+      },
+      "WpfFactory.Sample.Application/1.0.0": {
+        "dependencies": {
+          "WpfFactory.Sample.Domain": "1.0.0"
+        },
+        "runtime": {
+          "WpfFactory.Sample.Application.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "WpfFactory.Sample.Domain/1.0.0": {
+        "runtime": {
+          "WpfFactory.Sample.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "WpfFactory.Sample.Infrastructure/1.0.0": {
+        "dependencies": {
+          "FirebirdSql.Data.FirebirdClient": "10.3.4",
+          "WpfFactory.Sample.Application": "1.0.0",
+          "WpfFactory.Sample.Domain": "1.0.0"
+        },
+        "runtime": {
+          "WpfFactory.Sample.Infrastructure.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "WpfFactory.Sample.Wpf/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "FirebirdSql.Data.FirebirdClient/10.3.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-lmaY+XQvnhPl1YRrY+lzTZPD88YDbllelN5RhFMrzinqSmjWpWZRE0A4AI1L2mPBNAI346Q8MHAvnJjDPd7VnQ==",
+      "path": "firebirdsql.data.firebirdclient/10.3.4",
+      "hashPath": "firebirdsql.data.firebirdclient.10.3.4.nupkg.sha512"
+    },
+    "WpfFactory.Sample.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "WpfFactory.Sample.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "WpfFactory.Sample.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

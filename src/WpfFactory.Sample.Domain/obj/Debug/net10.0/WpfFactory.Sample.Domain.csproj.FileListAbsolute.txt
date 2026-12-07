@@ -1,0 +1,11 @@
+C:\Users\silve\Documents\Mis Proyectos\WPFFactory\src\WpfFactory.Sample.Domain\bin\Debug\net10.0\WpfFactory.Sample.Domain.deps.json
+C:\Users\silve\Documents\Mis Proyectos\WPFFactory\src\WpfFactory.Sample.Domain\bin\Debug\net10.0\WpfFactory.Sample.Domain.dll
+C:\Users\silve\Documents\Mis Proyectos\WPFFactory\src\WpfFactory.Sample.Domain\bin\Debug\net10.0\WpfFactory.Sample.Domain.pdb
+C:\Users\silve\Documents\Mis Proyectos\WPFFactory\src\WpfFactory.Sample.Domain\obj\Debug\net10.0\WpfFactory.Sample.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\silve\Documents\Mis Proyectos\WPFFactory\src\WpfFactory.Sample.Domain\obj\Debug\net10.0\WpfFactory.Sample.Domain.AssemblyInfoInputs.cache
+C:\Users\silve\Documents\Mis Proyectos\WPFFactory\src\WpfFactory.Sample.Domain\obj\Debug\net10.0\WpfFactory.Sample.Domain.AssemblyInfo.cs
+C:\Users\silve\Documents\Mis Proyectos\WPFFactory\src\WpfFactory.Sample.Domain\obj\Debug\net10.0\WpfFactory.Sample.Domain.csproj.CoreCompileInputs.cache
+C:\Users\silve\Documents\Mis Proyectos\WPFFactory\src\WpfFactory.Sample.Domain\obj\Debug\net10.0\WpfFactory.Sample.Domain.dll
+C:\Users\silve\Documents\Mis Proyectos\WPFFactory\src\WpfFactory.Sample.Domain\obj\Debug\net10.0\refint\WpfFactory.Sample.Domain.dll
+C:\Users\silve\Documents\Mis Proyectos\WPFFactory\src\WpfFactory.Sample.Domain\obj\Debug\net10.0\WpfFactory.Sample.Domain.pdb
+C:\Users\silve\Documents\Mis Proyectos\WPFFactory\src\WpfFactory.Sample.Domain\obj\Debug\net10.0\ref\WpfFactory.Sample.Domain.dll
